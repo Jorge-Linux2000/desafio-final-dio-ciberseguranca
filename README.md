@@ -28,3 +28,5 @@ Desafio final com agente de IA do curso de Cibersegurança da DIO
     _5. Se possível, teste correções numa cópia de homologação antes de aplicá-los ao servidor público._
 
     _Para escolher o próximo passo: você tem acesso aos arquivos-fonte Python, ou só ao servidor pela internet?_
+
+* A skill de vulnerabilidades trabalhou de forma interativa, apontando possíveis problemas, cuidados e sugestões a serem seguidas e por fim perguntou qual o nível de acesso que se tem ao servidor. Através das imagens (Dio_final 05, 06, 07, 08, 09, 10 e 11) é possível perceber todo o desenvolvimento que foi feito utilizando o agente de IA _hermes_ de acordo com a interação com o usuário.
