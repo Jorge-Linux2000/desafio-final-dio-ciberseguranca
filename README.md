@@ -11,3 +11,20 @@ Desafio final com agente de IA do curso de Cibersegurança da DIO
 ##PROJETO COM O ARQUIVO APP.PY
 
 * Criei, baseado no exemplo apresentado no curso pela especialista da DIO, Isadora, um pequeno arquivo em python com login e senha e solicitei que o agente de IA _hermes_ fizesse a análise de vulnerabilidades no arquivo e o mesmo retornou que não havia vulnerabilidades no código original apresentado, todavia fez algumas ressalvas e apresentou um código melhorado para ser aplicado, conforme pode ser visto nos arquivos de imagens (Dio_final01, 02, 03 e 04).
+
+* Optei por seguir em uma linha próxima à utilizada pela especialista DIO e fiz a seguinte pergunta ao agente _hermes_ após as inclusões que fiz (vulnerability-analysis):
+  **Quero analisar uma vulnerabilidade. Tenho um servidor Ubuntu com arquivos em python na internet. Entretanto, não sei por onde começar, pode me ajudar?**
+
+  O _hermes_ apresentou as seguintes instruções:
+
+    _1. Confirme quais domínios e servidores são seus e entram na análise;_
+
+    _2. Identifique quais aplicações python estão rodando e como são iniciadas (por exemplo, systemd, docker ou gunicorn);_
+
+    _3. Faça backup dos arquivos e da configuração antes de alterar qualquer coisa. Não compartilhe senhas, chaves ou arquivos .env;_
+
+    _4. Revise primeiro o código e as dependências: autenticação, consultas sql, uploads, execução de comandos e versões de bibliotecas_
+
+    _5. Se possível, teste correções numa cópia de homologação antes de aplicá-los ao servidor público._
+
+    _Para escolher o próximo passo: você tem acesso aos arquivos-fonte Python, ou só ao servidor pela internet?_
