@@ -10,4 +10,4 @@ Desafio final com agente de IA do curso de Cibersegurança da DIO
 
 ##PROJETO COM O ARQUIVO APP.PY
 
-* Criei, baseado no exemplo apresentado no curso pela especialista da DIO, Isadora, um pequeno arquivo em python com login e senha e solicitei que o agente de IA _hermes_ fizesse a análise de vulnerabilidades no arquivo e o mesmo retornou que não havia vulnerabilidades no código original apresentado, todavia fez algumas ressalvas e apresentou um código melhorado para ser aplicado.
+* Criei, baseado no exemplo apresentado no curso pela especialista da DIO, Isadora, um pequeno arquivo em python com login e senha e solicitei que o agente de IA _hermes_ fizesse a análise de vulnerabilidades no arquivo e o mesmo retornou que não havia vulnerabilidades no código original apresentado, todavia fez algumas ressalvas e apresentou um código melhorado para ser aplicado, conforme pode ser visto nos arquivos de imagens (Dio_final01, 02, 03 e 04).
