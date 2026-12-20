@@ -30,3 +30,7 @@ Desafio final com agente de IA do curso de Cibersegurança da DIO
     _Para escolher o próximo passo: você tem acesso aos arquivos-fonte Python, ou só ao servidor pela internet?_
 
 * A skill de vulnerabilidades trabalhou de forma interativa, apontando possíveis problemas, cuidados e sugestões a serem seguidas e por fim perguntou qual o nível de acesso que se tem ao servidor. Através das imagens (Dio_final 05, 06, 07, 08, 09, 10 e 11) é possível perceber todo o desenvolvimento que foi feito utilizando o agente de IA _hermes_ de acordo com a interação com o usuário.
+
+* Com esse desafio, foi possível aprender mais sobre o funcionamento de um agente de IA e como inserir novas funcionalidades no mesmo. Entre as habilidades adquiridas destaca-se a interação com o agente de IA, a familiariazação com ferramentas de IA, a importância do uso de IA na cibersegurança.
+
+* O curso como um todo foi capaz de apresentar cenários e laboratórios incríveis com diversas ferramentas que abrem um leque de possibilidades para uso de testes e novos labs mais sofisticados para entender o funcionamento e as técnicas de exploit. Portanto, trouxe aos alunos do curso uma vasta possibilidade de como aprender e onde buscar novas informações e ferramentas para utilizar no dia a dia para proteger os diversos serviços publicados em rede.
